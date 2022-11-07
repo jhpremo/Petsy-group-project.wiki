@@ -1,4 +1,3 @@
-# Feature List 
 
 ## 1. Account creation, log in, log out, and demo login
 * Users can sign up, log in, and log out.
