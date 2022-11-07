@@ -1,13 +1,13 @@
 # Feature List 
 
-## 1.Account creation, log in, log out, and demo login
+## 1. Account creation, log in, log out, and demo login
 
-## 2.Product Listings
+## 2. Product Listings
 
-## 3.Shopping Carts
+## 3. Carts
 
-## 4.Comments / Reviews
+## 4. Comments / Reviews
 
-## 5.Search
+## 5. Search
 
-### 6.Bonus Features
+### 6. Bonus Features
