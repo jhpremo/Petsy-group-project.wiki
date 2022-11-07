@@ -10,4 +10,4 @@
 
 ## 5. Search
 
-### 6. Bonus Features
+## 6. Bonus Features
