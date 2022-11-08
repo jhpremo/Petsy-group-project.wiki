@@ -3,3 +3,7 @@
 [Feature List](https://github.com/jhpremo/Petsy-group-project/wiki/Feature-List)
 
 [User Stories](https://github.com/jhpremo/Petsy-group-project/wiki/User-Stories)
+
+[Database Schema](https://github.com/jhpremo/Petsy-group-project/wiki/Database-Schema)
+
+
