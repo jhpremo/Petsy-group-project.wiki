@@ -17,38 +17,135 @@
 * Successful Response:
   * Status code:
   * Body:
-    {}
 
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
 
+    ```json
+    {
+     
+    }
+    ```
 ### Get one items details by item id
 * Method: GET
 * Route: /api/items/:itemId
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Post an item
 * Method: POST
 * Route: /api/items
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Edit an Item by item id
 * Method: PUT
 * Route: /api/items/:itemId
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Delete an Item by item id
 * Method: DELETE
 * Route: /api/item/:itemId
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Add an image to an Item by item id
 * Method: POST
 * Route: /api/items/:itemId/images
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 # Reviews
 
@@ -56,13 +153,47 @@
 * Method: GET
 * Route: /api/items/:itemId/reviews
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Get session users reviews
 * Method: GET
 * Route: /api/session/reviews
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Get all reviews by seller Id
 * Method: GET
@@ -74,7 +205,24 @@
 * Method: POST
 * Route: /api/items/:itemId/reviews
 * Request body:
-* Response body:
+* Successful Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
+* Error Response:
+  * Status code:
+  * Body:
+
+    ```json
+    {
+     
+    }
+    ```
 
 ### Edit a review by review Id
 * Method: PUT
