@@ -224,7 +224,7 @@
 
 - Authorization required
 - Method: DELETE
-- Route: /api/item/:itemId
+- Route: /api/items/:itemId
 - Request body: none
 - Successful Response:
 
