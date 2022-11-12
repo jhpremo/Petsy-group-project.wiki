@@ -468,7 +468,7 @@
     {
       "id": 1,
       "user": { "first": "Mick", "last": "Wazzowski" },
-      "sellerId": 1,
+      "sellerId": 2,
       "itemId": 1,
       "text": "Was indeed the finest pet item available",
       "date": "2022/11/09",
