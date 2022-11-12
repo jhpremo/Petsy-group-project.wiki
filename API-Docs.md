@@ -303,7 +303,7 @@
       "itemReviews": [
         {
           "id": 1,
-          "user": { "id": 1, "first": "Mick", "last": "Wazzowski" },
+          "user": { "id": 1, "username": "Mike" },
           "sellerId": 1,
           "itemId": 1,
           "text": "Was indeed the finest pet item available",
