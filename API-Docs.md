@@ -528,7 +528,7 @@
     }
     ```
 
-### Review images by review Id
+### Get review images by review Id
 
 - Authorization required
 - Method: GET
@@ -560,11 +560,11 @@
     }
     ```
 
-### Review images by seller Id
+### Get review images by seller (user) Id
 
 - Authorization required
 - Method: GET
-- Route: /api/user/:sellerId/images
+- Route: /api/users/:sellerId/review-images
 - Request body: None
 - Status code: 200
   - Body:
