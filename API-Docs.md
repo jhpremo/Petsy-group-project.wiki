@@ -528,6 +528,72 @@
     }
     ```
 
+### Review images by review Id
+
+- Authorization required
+- Method: GET
+- Route: /api/reviews/:reviewId/images
+- Request body: None
+- Status code: 200
+  - Body:
+
+    ```json
+    {
+      "reviewImages": [
+        {
+          "id": 1,
+          "reviewId": 1,
+          "url": "https://reviewimage.jpg"
+        }
+      ]
+    }
+    ```
+
+- Error Response:
+
+  - Status code: 404
+  - Body:
+
+    ```json
+    {
+      "message": "review not found"
+    }
+    ```
+
+### Review images by seller Id
+
+- Authorization required
+- Method: GET
+- Route: /api/user/:sellerId/images
+- Request body: None
+- Status code: 200
+  - Body:
+
+    ```json
+    {
+      "sellerReviewImages": [
+        {
+          "id": 1,
+          "reviewId": 1,
+          "url": "https://reviewimage.jpg"
+        }
+      ]
+    }
+    ```
+
+- Error Response:
+
+  - Status code: 404
+  - Body:
+
+    ```json
+    {
+      "message": "seller not found"
+    }
+    ```
+
+
+
 ### Add a review image by review Id
 
 - Authorization required
