@@ -85,6 +85,16 @@
                "url": "https://reviewimage.jpg"
               }
         ],
+        "modalReview": {
+                  "date": "Wed, 16 Nov 2022 10:11:14 GMT",
+                  "product_name": "Personalized Dog Bed",
+                  "product_price": 53.99,
+                  "product_url": "https://image.jpg",
+                  "rating": 5,
+                  "text": "review text",
+                  "url": "https://image20.jpg",
+                 "username": "Johnny"
+        }
 
       }
 
