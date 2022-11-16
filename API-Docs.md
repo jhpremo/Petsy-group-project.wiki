@@ -524,37 +524,6 @@
     }
     ```
 
-### Get review images by review Id
-
-- Authorization required
-- Method: GET
-- Route: /api/reviews/:reviewId/images
-- Request body: None
-- Status code: 200
-  - Body:
-
-    ```json
-    {
-      "reviewImages": [
-        {
-          "id": 1,
-          "reviewId": 1,
-          "url": "https://reviewimage.jpg"
-        }
-      ]
-    }
-    ```
-
-- Error Response:
-
-  - Status code: 404
-  - Body:
-
-    ```json
-    {
-      "message": "review not found"
-    }
-    ```
 
 ### Get review images by seller Id
 
