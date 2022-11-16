@@ -560,7 +560,7 @@
     }
     ```
 
-### Get review images by seller (user) Id
+### Get review images by seller Id
 
 - Authorization required
 - Method: GET
