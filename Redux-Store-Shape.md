@@ -77,13 +77,6 @@
                 }
             }
         },
-        "reviewImages": [
-             {
-               "id": 1,
-               "reviewId": 1,
-               "url": "https://reviewimage.jpg"
-              }
-        ],
         "sellerReviewImages": [
              {
                "id": 1,
@@ -92,7 +85,7 @@
               }
         ],
 
-}
+      }
 
     }
 
