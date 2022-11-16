@@ -46,6 +46,7 @@
                 "text": "Was indeed the finest pet item available",
                 "date": "2022/11/09",
                 "starRating": 3
+                "imageURLs": ["http://www.imageurl.com/image.jpeg"]
             }
         },
 
