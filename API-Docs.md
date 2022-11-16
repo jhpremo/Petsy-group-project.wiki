@@ -337,8 +337,7 @@
   - Body:
 
     ```json
-    {
-      "userReviews": [
+    [
         {
           "id": 1,
           "item": {
@@ -351,8 +350,7 @@
           "starRating": 3,
           "date": "2022/11/09"
         }
-      ]
-    }
+     ]
     ```
 
 ### Get all reviews by seller Id
@@ -366,8 +364,7 @@
   - Body:
 
     ```json
-    {
-      "sellerReviews": [
+    [
         {
           "id": 1,
           "user": { "first": "Mick", "last": "Wazzowski" },
@@ -377,8 +374,7 @@
           "date": "2022/11/09",
           "starRating": 3
         }
-      ]
-    }
+    ]
     ```
 
 - Error Response:
