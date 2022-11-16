@@ -564,7 +564,7 @@
 
 - Authorization required
 - Method: GET
-- Route: /api/seller/:sellerId/review-images
+- Route: /api/sellers/:sellerId/review-images
 - Request body: None
 - Status code: 200
   - Body:
