@@ -326,6 +326,39 @@
     }
     ```
 
+### Get review by review id
+- Method: GET
+- Route: /api/reviews/:reviewId/
+- Request body: none
+- Successful Response:
+
+  - Status code: 200
+  - Body:
+
+    ```json
+    {
+       "date": "Wed, 16 Nov 2022 10:11:14 GMT",
+       "product_name": "Personalized Dog Bed",
+       "product_price": 53.99,
+       "product_url": "https://i.etsystatic.com/21637299/r/il/54efa6/2109724800/il_794xN.2109724800_sdo1.jpg",
+       "rating": 5,
+       "text": "review text",
+       "url": "https://i.etsystatic.com/iap/b4e5dc/3396813168/iap_640x640.3396813168_mhxcqlct.jpg?version=0",
+       "username": "Johnny's cash exchange"
+    }
+    ```
+
+- Error Response:
+
+  - Status code: 404
+  - Body:
+
+    ```json
+    {
+      "message": "Review not found"
+    }
+    ```
+
 ### Get session users reviews
 
 - Authentication required
