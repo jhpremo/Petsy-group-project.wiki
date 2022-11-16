@@ -339,6 +339,7 @@
     {
        "date": "Wed, 16 Nov 2022 10:11:14 GMT",
        "product_name": "Personalized Dog Bed",
+       "product_id": 1,
        "product_price": 53.99,
        "product_url": "https://i.etsystatic.com/21637299/r/il/54efa6/2109724800/il_794xN.2109724800_sdo1.jpg",
        "rating": 5,
