@@ -309,7 +309,12 @@
           "text": "Was indeed the finest pet item available",
           "date": "2022/11/09",
           "starRating": 3,
-          "imgUrls": ['https://img.jpg',]
+          "imgUrls": [
+               "https://www.imageurl.com/image.jpeg1",
+               "https://www.imageurl.com/image.jpeg2",
+               "https://www.imageurl.com/image.jpeg3",
+               "https://www.imageurl.com/image.jpeg4"
+           ]
         }
       ]
     }
@@ -341,10 +346,10 @@
        "product_name": "Personalized Dog Bed",
        "product_id": 1,
        "product_price": 53.99,
-       "product_url": "https://i.etsystatic.com/21637299/r/il/54efa6/2109724800/il_794xN.2109724800_sdo1.jpg",
+       "product_url": "https://www.imageurl.com/image.jpeg1",
        "rating": 5,
        "text": "review text",
-       "url": "https://i.etsystatic.com/iap/b4e5dc/3396813168/iap_640x640.3396813168_mhxcqlct.jpg?version=0",
+       "url": "https://www.imageurl.com/image.jpeg2",
        "username": "Johnny's cash exchange"
     }
     ```
