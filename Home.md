@@ -7,3 +7,5 @@
 [Database Schema](https://github.com/jhpremo/Petsy-group-project/wiki/Database-Schema)
 
 [Redux Store Shape](https://github.com/jhpremo/Petsy-group-project/wiki/Redux-Store-Shape)
+
+[API docs](https://github.com/jhpremo/Petsy-group-project/wiki/API-Docs)
